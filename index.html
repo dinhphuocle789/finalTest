@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Dinh Phuoc Le">
+    <meta name="description" content="Final Test">
+    <title>Game Sắp Xếp Thứ Tự 11 Ô</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen p-6">
+
+    <!-- Container -->
+    <div class="max-w-6xl mx-auto bg-white rounded-xl shadow p-6">
+
+        <!-- Nút bắt đầu -->
+        <div class="text-center mb-6">
+            <button class="bg-green-500 hover:bg-green-600 text-white px-6 py-2 rounded-lg font-semibold">
+                Bắt đầu
+            </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+
+            <!-- 12 ô -->
+            <div class="lg:col-span-3 bg-gray-50 p-6 rounded-xl shadow">
+                <div class="grid grid-cols-4 gap-4">
+
+                    <!-- Các ô -->
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-green-100 text-green-500">1</div>
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-red-100 text-red-500">2</div>
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-blue-100 text-blue-500">3</div>
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-purple-100 text-purple-500">4</div>
+
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-yellow-100 text-yellow-500">5</div>
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-pink-100 text-pink-500">6</div>
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-indigo-100 text-indigo-500">7</div>
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-gray-100 text-gray-500">8</div>
+
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-emerald-100 text-emerald-500">9</div>
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-amber-100 text-amber-500">10</div>
+                    <div class="w-24 h-24 flex items-center justify-center text-2xl font-bold rounded-xl cursor-pointer transition hover:scale-105 bg-lime-100 text-lime-500">11</div>
+
+                    <!-- Ô trống -->
+                    <div class="w-24 h-24 bg-black rounded-xl"></div>
+
+                </div>
+            </div>
+
+            <!-- Cột bên phải -->
+            <div class="space-y-4">
+
+                <!-- Đồng hồ -->
+                <div class="bg-green-100 rounded-xl p-4 text-center shadow">
+                    <div class="font-semibold">Đồng Hồ</div>
+                    <div class="text-2xl font-bold mt-2">00:00</div>
+                </div>
+
+                <!-- Hướng di chuyển -->
+                <div class="bg-gray-50 rounded-xl p-4 shadow text-center">
+                    <div class="font-semibold mb-3">Hướng Dẫn Di Chuyển</div>
+
+                    <div class="grid grid-cols-3 gap-2 justify-center">
+                        <div></div>
+                        <div class="bg-gray-200 rounded-lg py-2 font-semibold">↑</div>
+                        <div></div>
+
+                        <div class="bg-gray-200 rounded-lg py-2 font-semibold">←</div>
+                        <div class="bg-gray-200 rounded-lg py-2 font-semibold">↓</div>
+                        <div class="bg-gray-200 rounded-lg py-2 font-semibold">→</div>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-2 mt-3">
+                        <div></div>
+                        <div class="bg-gray-200 rounded-lg py-2 font-semibold">W</div>
+                        <div></div>
+                        <div class="bg-gray-200 rounded-lg py-2 font-semibold">A</div>
+                        <div class="bg-gray-200 rounded-lg py-2 font-semibold">S</div>
+                        <div class="bg-gray-200 rounded-lg py-2 font-semibold">D</div>
+                    </div>
+
+                    <div class="mt-2 text-sm text-gray-500">Hoặc dùng W A S D</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Lịch sử chơi game -->
+        <div class="mt-8">
+            <h3 class="font-semibold text-center mb-2">Lịch Sử Lượt Chơi</h3>
+
+            <table class="w-full border text-sm">
+                <thead class="bg-gray-200">
+                    <tr>
+                        <th class="border px-2 py-1">#</th>
+                        <th class="border px-2 py-1">Bước đi</th>
+                        <th class="border px-2 py-1">Thời Gian</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
